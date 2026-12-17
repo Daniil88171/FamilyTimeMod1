@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "familytime",
+  "version": "${version}",
+  "name": "Family Time",
+  "description": "Family Time mod with Wolf Mama and Wolf Child companions.",
+  "authors": [
+    "Principal Developer"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.familytime.FamilyTimeMod"
+    ],
+    "client": [
+      "com.familytime.client.FamilyTimeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
